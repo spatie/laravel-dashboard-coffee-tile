@@ -7,7 +7,7 @@ Over at Spatie we drink a lot of coffee. How much coffee? We had no idea until w
 
 Using a separate Raspberry Pi running [this Python script](https://github.com/spatie/dashboard-coffee-listener/) we can listen to the sounds our office coffee machine makes and update the dashboard tile with the latest statistics.
 
-This tile can be used on [the Laravel Dashboard](https://docs.spatie.be/laravel-dashboard).
+This tile can be used on [the Laravel Dashboard](https://spatie.be/docs/laravel-dashboard).
 
 ![image](https://user-images.githubusercontent.com/6287961/140376262-2c257983-d38a-4fc0-ac61-518643111d77.png)
 
